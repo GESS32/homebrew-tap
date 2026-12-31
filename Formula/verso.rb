@@ -1,8 +1,8 @@
 class Verso < Formula
   desc "Run AI tools on your Verso Station from the terminal"
   homepage "https://github.com/GESS32/verso"
-  url "https://github.com/GESS32/verso/releases/download/station-v0.1.0/verso-0.1.0-macos.tar.gz"
-  sha256 "a0c806f50198979d9ef894928c86e7c702282788ccf19c2bd8df22f0906c542d"
+  url "https://github.com/GESS32/verso/releases/download/station-v0.1.1/verso-0.1.1-macos.tar.gz"
+  sha256 "dd70665805b32a22d8c2a9f4fdd606a4ecd07b64cfbd845aa92903f5a6cdf557"
   license "MPL-2.0"
 
   depends_on macos: :ventura

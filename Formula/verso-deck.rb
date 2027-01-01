@@ -1,8 +1,8 @@
 class VersoDeck < Formula
   desc "Menu bar app for Verso Station: start AI tools, watch jobs, open results"
   homepage "https://github.com/GESS32/verso"
-  url "https://github.com/GESS32/verso/archive/refs/tags/deck-v0.0.1.tar.gz"
-  sha256 "89ad1d397d4e5790177fd6ba7fe2468737a12c3165bf54199ad117823f79ab52"
+  url "https://github.com/GESS32/verso/archive/refs/tags/deck-v0.0.2.tar.gz"
+  sha256 "b0480469bbca10a7c669a9b347401d793ee7b25553c774e68832a09dda51f5d4"
   license "MPL-2.0"
 
   depends_on macos: :ventura
